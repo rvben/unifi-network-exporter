@@ -1,5 +1,5 @@
 # Build stage
-FROM rust:1.88 AS builder
+FROM rust:1.100.1-bookworm AS builder
 
 # Create app directory
 WORKDIR /app
